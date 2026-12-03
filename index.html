@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>토닥토닥 키오스크</title><link rel="stylesheet" href="css/style.css"><meta name="theme-color" content="#f28c28">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="토닥토닥">
+<meta name="mobile-web-app-capable" content="yes">
+</head><body>
+<header><b>🧡 토닥토닥 키오스크</b><nav><button data-page="home">학습하기</button><button data-page="progress">나의 학습</button><button data-page="guardian">보호자</button></nav></header>
+<main>
+<section id="home" class="page active"><div class="hero"><small>천천히, 하나씩, 함께</small><h1>처음이어도 괜찮아요.<br>토닥토닥 연습해 봐요!</h1><p>실제 키오스크와 비슷한 화면으로 편안하게 연습할 수 있어요.</p></div><h2>무엇을 연습해 볼까요?</h2><div id="categories" class="grid"></div></section>
+<section id="practice" class="page"><button id="back">← 학습 목록</button><p id="cat"></p><h1 id="title"></h1><div class="track"><div id="bar"></div></div><div class="layout"><article class="kiosk"><div class="kioskhead">키오스크 연습 <span id="step"></span></div><div id="stage"></div><div class="actions"><button id="hint">💡 힌트 보기</button><button id="voice">🔊 음성 안내</button></div><p id="feedback">화면을 천천히 살펴보고 선택해 보세요.</p></article><aside><h2>🌷 토닥토닥 도우미</h2><p>실수해도 괜찮아요. 다시 선택할 수 있어요.</p></aside></div></section>
+<section id="result" class="page center"><div class="hero"><h1>🎉 정말 잘하셨어요!</h1><p id="resultText"></p><h1 id="score">100점</h1><p id="reward"></p><button id="retry">다시 연습하기</button><button data-page="home">학습 목록으로</button></div></section>
+<section id="progress" class="page"><h1>나의 성장 기록 🌱</h1><div class="stats"><div>완료한 연습<strong id="count">0회</strong></div><div>평균 점수<strong id="avg">-</strong></div><div>모은 배지<strong id="badgesCount">0개</strong></div></div><h2>최근 학습 기록</h2><div id="history"></div><h2>배지</h2><div id="badges" class="grid"></div></section>
+<section id="guardian" class="page"><h1>보호자 학습 현황</h1><p>현재 브라우저에 저장된 학습 기록입니다.</p><div id="guardianData"></div><p class="muted">※ 다른 기기에서 확인하려면 서버 및 계정 연동이 필요합니다.</p></section>
+</main><footer>토닥토닥 키오스크 · 부담 없이 연습하고 자신감을 키워요</footer><script type="module" src="js/app.js"></script><script>
+);
+  });
+}
+</script>
+</body></html>

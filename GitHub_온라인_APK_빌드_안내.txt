@@ -1,0 +1,27 @@
+토닥토닥 Android APK 온라인 자동 빌드 안내
+
+이 ZIP은 사용자가 보내준 Android 프로젝트에 GitHub Actions 자동 빌드 설정을 추가한 것입니다.
+기존 앱의 화면·기능 파일은 수정하지 않았습니다.
+
+1. ZIP 압축을 풉니다.
+2. GitHub에 로그인하고 New repository를 눌러 새 저장소를 만듭니다.
+   저장소 이름 예: todak-android
+   Public 또는 Private 모두 가능하며, 공개할 필요는 없습니다.
+3. 압축을 푼 todak_android_project 폴더 안의 모든 파일과 폴더를 저장소 최상위(root)에 올립니다.
+   중요: .github 폴더도 반드시 올려야 합니다.
+4. GitHub 저장소의 Actions 탭을 엽니다.
+5. 왼쪽에서 "Build Todak APK"를 선택합니다.
+6. "Run workflow"가 보이면 눌러 실행합니다. (main 브랜치 선택)
+   파일을 main에 올린 직후에는 자동으로 빌드가 시작될 수도 있습니다.
+7. 작업이 완료되면 초록색 체크 표시가 뜹니다.
+8. 해당 실행 기록을 열고 아래 Artifacts에서 todak-debug-apk를 다운로드합니다.
+9. ZIP 압축을 풀면 app-debug.apk가 있습니다.
+10. APK를 안드로이드 휴대폰으로 옮겨 설치합니다.
+
+참고
+- 온라인 빌드는 GitHub Actions를 사용합니다. 공개 저장소는 일반적인 공개 저장소 사용량 정책이 적용되고,
+  비공개 저장소는 계정의 무료 사용량 한도에 따라 달라질 수 있습니다.
+- 이 파일은 서명된 Play Store 배포용이 아니라 개인 설치용 debug APK를 생성합니다.
+- APK를 설치할 때 Android에서 출처 확인 경고가 나올 수 있습니다.
+- 앱 권한과 동작은 설치 전에 확인하세요.
+- 현재 프로젝트는 Android WebView 안에 기존 웹앱을 표시하는 구성입니다.

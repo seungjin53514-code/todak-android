@@ -1,0 +1,18 @@
+토닥토닥 안드로이드 앱 프로젝트
+
+현재 폴더는 기존 토닥토닥 웹 프로그램을 Android 앱(WebView)으로 포장한 Android Studio 프로젝트입니다.
+앱 화면과 기능 소스는 app/src/main/assets 안에 들어 있습니다.
+
+APK 생성 방법
+1. PC에 Android Studio를 설치합니다.
+2. Android Studio에서 이 폴더(TodakAndroid)를 엽니다.
+3. Android SDK 35 설치 안내가 나오면 설치합니다.
+4. 상단 메뉴 Build > Build Bundle(s) / APK(s) > Build APK(s)를 선택합니다.
+5. 빌드가 끝나면 app/build/outputs/apk/debug/app-debug.apk 파일을 휴대폰으로 옮깁니다.
+6. 휴대폰에서 APK를 눌러 설치합니다. 출처를 알 수 없는 앱 설치 허용 안내가 나오면 해당 설치 앱에 허용합니다.
+
+참고
+- 이 실행 환경에는 Android SDK와 Gradle 빌드 도구가 없어 APK 바이너리 자체를 여기서 생성하지 못했습니다.
+- 프로젝트 파일은 Android Studio에서 APK로 빌드할 수 있도록 구성했습니다.
+- 최초 Android Studio 빌드 시 Gradle 플러그인과 AndroidX 라이브러리를 인터넷으로 내려받습니다.
+- 학습 기록은 해당 기기의 앱 저장공간에 저장됩니다.

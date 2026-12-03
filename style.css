@@ -1,0 +1,534 @@
+/* =========================
+   기본 설정
+========================= */
+:root {
+    --orange: #ed9865;
+    --green: #5d9074;
+    --ink: #34423b;
+    --cream: #fff4ea;
+    --mint: #eaf4ed;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fbfaf7;
+    color: var(--ink);
+    font: 18px Arial, 'Malgun Gothic', sans-serif;
+}
+
+/* =========================
+   헤더 및 네비게이션
+========================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+header b {
+    font-size: 22px;
+    color: #cf7545;
+}
+
+nav {
+    display: flex;
+    gap: 8px;
+}
+
+/* =========================
+   공통 버튼
+========================= */
+button {
+    padding: 13px 18px;
+    border: 0;
+    border-radius: 13px;
+    background: #f0f2ed;
+    color: var(--ink);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(.97);
+}
+
+/* =========================
+   기본 레이아웃
+========================= */
+main {
+    max-width: 1100px;
+    min-height: 80vh;
+    margin: auto;
+    padding: 35px 22px;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.center {
+    text-align: center;
+}
+
+/* =========================
+   메인 화면
+========================= */
+.hero {
+    margin-bottom: 35px;
+    padding: 42px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #fff0e3, #edf6ef);
+}
+
+.hero small {
+    color: #c87545;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 40px;
+    line-height: 1.35;
+}
+
+.hero .muted,
+.category small {
+    color: #718078;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.category {
+    min-height: 155px;
+    padding: 24px;
+    background: white;
+    text-align: left;
+    border: 2px solid transparent;
+    box-shadow: 0 8px 24px #0000000c;
+}
+
+.category:hover {
+    border-color: #efbd9f;
+}
+
+.emoji {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 42px;
+}
+
+.category strong {
+    display: block;
+    font-size: 23px;
+}
+
+/* =========================
+   진행 상태 표시
+========================= */
+.track {
+    height: 10px;
+    margin: 22px 0;
+    background: #e7eae5;
+    border-radius: 20px;
+}
+
+.track div {
+    width: 0;
+    height: 100%;
+    background: var(--green);
+    border-radius: 20px;
+}
+
+/* =========================
+   키오스크 화면
+========================= */
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 20px;
+}
+
+.kiosk,
+aside {
+    overflow: hidden;
+    background: white;
+    border: 7px solid #e7e9e4;
+    border-radius: 22px;
+}
+
+.kioskhead {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #f1f3ef;
+    font-weight: bold;
+}
+
+#stage {
+    min-height: 280px;
+    padding: 25px;
+}
+
+#stage h2 {
+    margin-top: 0;
+}
+
+/* =========================
+   선택 버튼
+========================= */
+.choices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.choices button {
+    min-height: 75px;
+    background: white;
+    border: 2px solid #e6ebe5;
+}
+
+.choices button:hover {
+    background: var(--cream);
+    border-color: var(--orange);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 25px 15px;
+}
+
+#feedback {
+    margin: 0;
+    padding: 15px 25px;
+    background: #f2f8f3;
+    color: var(--green);
+}
+
+/* =========================
+   병원 선택 카드
+========================= */
+.hospital-choices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.hospital-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 130px;
+    padding: 18px;
+    background: white;
+    border: 2px solid #e5eee7;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.hospital-card:hover {
+    background: var(--cream);
+    border-color: var(--orange);
+}
+
+.hospital-emoji {
+    font-size: 36px;
+}
+
+.hospital-card strong {
+    font-size: 20px;
+}
+
+.hospital-card small {
+    color: #66756b;
+    font-size: 13px;
+}
+
+/* =========================
+   학습 기록 및 통계
+========================= */
+aside {
+    padding: 22px;
+    background: var(--mint);
+    border: 0;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.stats div {
+    padding: 22px;
+    background: white;
+    border-radius: 18px;
+}
+
+.stats strong {
+    display: block;
+    margin-top: 10px;
+    color: var(--green);
+    font-size: 30px;
+}
+
+.record {
+    padding: 15px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.badge {
+    padding: 18px;
+    background: var(--cream);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.muted {
+    color: #718078;
+}
+
+/* =========================
+   완료 화면 및 푸터
+========================= */
+.center .hero {
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+footer {
+    padding: 25px;
+    color: #718078;
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+/* =========================
+   반응형 화면
+========================= */
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav button {
+        flex: 1;
+        padding: 10px 5px;
+        font-size: 15px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .choices button {
+        font-size: 16px;
+    }
+
+    .hospital-choices {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .hospital-card {
+        min-height: 115px;
+        padding: 12px;
+    }
+}
+
+
+.train-times button {
+    min-height: 55px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.choices button:disabled {
+    background: #eeeeee;
+    color: #999999;
+    border-color: #dddddd;
+    cursor: not-allowed;
+}
+/* =========================
+   기차 키오스크 전용 디자인
+========================= */
+
+.train-panel {
+    padding: 20px;
+    background: #f3f6fa;
+    border-radius: 14px;
+}
+
+.train-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px;
+    margin-bottom: 20px;
+    background: #173b65;
+    color: white;
+    border-radius: 12px;
+}
+
+.train-station {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.train-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.train-card {
+    padding: 18px;
+    background: white;
+    border: 2px solid #dce4ed;
+    border-radius: 12px;
+    text-align: left;
+}
+.train-card {
+    width: 100%;
+    text-align: left;
+    transition: .2s;
+}
+
+.train-card:focus {
+    outline: 2px solid #32699f;
+}
+
+.train-info {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.train-notice {
+    margin-top: 15px;
+    color: #718078;
+    font-size: 13px;
+}
+.train-card:hover {
+    background: #edf4fc;
+    border-color: #32699f;
+}
+
+.train-card strong {
+    color: #173b65;
+}
+
+.train-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.train-time {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.train-price {
+    color: #173b65;
+    font-weight: bold;
+}
+
+.train-times {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.train-times button {
+    min-height: 60px;
+    background: white;
+    border: 2px solid #dce4ed;
+    border-radius: 10px;
+}
+
+#trainDate {
+    width: 100%;
+    max-width: 320px;
+    padding: 15px;
+    border: 2px solid #dce4ed;
+    border-radius: 10px;
+    font-size: 18px;
+}
+/* 기차 좌석 선택 */
+.train-seat-info {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    padding: 15px;
+    background: #edf4fc;
+    border-radius: 10px;
+}
+
+.train-seat-map {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 350px;
+    margin: 25px auto;
+}
+
+.train-seat {
+    padding: 20px;
+    background: white;
+    border: 2px solid #32699f;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #173b65;
+}
+
+.train-seat:hover {
+    background: #dceafa;
+}
